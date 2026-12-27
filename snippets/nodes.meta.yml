@@ -1,12 +1,4 @@
 proxies:
-- name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 54.213.89.22
-  skip-cert-verify: true
-  sni: vk.com
-  tls: false
-  type: hysteria2
 - name: '@OutlineReleasedKey'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -152,13 +144,6 @@ proxies:
   port: 443
   server: 50.7.38.243
   sni: promo.betust.net
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #6'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  sni: app.streamru30.net
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
